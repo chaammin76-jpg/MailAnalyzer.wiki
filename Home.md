@@ -27,7 +27,7 @@
 ## Технологии
 
 - C#
-- .NET 8
+- .NET 10
 - WPF
 - Git
 - GitHub
